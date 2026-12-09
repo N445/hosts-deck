@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Hosts Deck</title>
+    <script type="module" src="main.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <label class="search">
+        <span aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Rechercher une IP, un host, un groupe…" aria-label="Recherche globale" autocomplete="off" spellcheck="false" />
+        <kbd>Ctrl F</kbd>
+      </label>
+      <button id="undo" class="ghost icon" aria-label="Annuler" disabled>↶</button>
+      <button id="redo" class="ghost icon" aria-label="Rétablir" disabled>↷</button>
+      <button id="backups-open" class="ghost" title="Sauvegardes du fichier (Ctrl+Maj+H)">Sauvegardes</button>
+      <button id="raw-toggle" class="ghost" title="Vue fichier brut (Ctrl+E)" aria-pressed="false">&lt;/&gt; Brut</button>
+      <button id="help-open" class="ghost icon" title="Raccourcis clavier (?)" aria-label="Raccourcis clavier">?</button>
+    </header>
+    <div id="external" class="banner" hidden role="alert">
+      <span>Le fichier hosts a été modifié en dehors de l'app pendant que vous aviez un brouillon en cours.</span>
+      <button data-action="external-diff" class="ghost">Voir les changements</button>
+      <button data-action="reload">Recharger (perd le brouillon)</button>
+      <button data-action="overwrite" class="ghost">Écraser avec mon brouillon</button>
+      <button data-action="keep" class="ghost">Plus tard</button>
+    </div>
+    <div class="layout">
+      <nav class="sidebar" aria-label="Groupes">
+        <div class="sidebar-head">
+          <h2 id="groups-title">Groupes</h2>
+          <button id="group-new" class="ghost icon" title="Nouveau groupe (Ctrl+Maj+N)" aria-label="Nouveau groupe">+</button>
+        </div>
+        <ul id="groups" role="listbox" aria-labelledby="groups-title"></ul>
+        <div id="drop-new">+ Nouveau groupe avec ces entrées</div>
+        <section id="health" aria-label="À vérifier"></section>
+      </nav>
+      <main id="main">
+        <div id="view"></div>
+        <div id="selection-bar" class="selection-bar" role="group" aria-label="Actions sur la sélection" hidden></div>
+      </main>
+    </div>
+    <footer id="status" role="status" hidden></footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="dialog"></dialog>
+  </body>
+</html>

@@ -1,0 +1,215 @@
+
+127.0.0.1	localhost
+127.0.1.1	robin-zorin
+
+# The following lines are desirable for IPv6 capable hosts
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+
+# GROUPE local
+127.0.0.1 traefik.local
+127.0.0.1 mqtt.local
+127.0.0.1 kuma.local
+127.0.0.1 boutique-novenci-2022.local
+127.0.0.1 novenci.local
+127.0.0.1 ecommerce-novenci.local
+127.0.0.1 formation-sylius.local
+127.0.0.1 symfony-6.local
+127.0.0.1 nvl.local
+127.0.0.1 portail-nvl.local
+127.0.0.1 oyat.local
+127.0.0.1 it.oyat.local
+127.0.0.1 de.oyat.local
+127.0.0.1 mvueapp-35.local
+10.16.100.85  mvueapp-ftp.local
+127.0.0.1 mvueapp.local
+127.0.0.1 poupelin.local
+127.0.0.1 kalyste.local
+127.0.0.1 symfony-6.local
+127.0.0.1 symfony-7.local
+127.0.0.1 mousnierphilippe.local
+127.0.0.1 saniteck2019.local
+127.0.0.1 delage-systemes.local
+127.0.0.1 vaelia.local
+127.0.0.1 campingcar16.local
+127.0.0.1 vaelia-2022.local
+127.0.0.1 mailer-formation.local
+127.0.0.1 luro.local
+127.0.0.1 comptoir-plantes.local
+127.0.0.1 le-comptoir-des-plantes.local
+127.0.0.1 project-manager.local
+127.0.0.1 cds.local
+127.0.0.1 widget-dynamicator.local
+127.0.0.1 relance-recouvrement.local
+127.0.0.1 construction-notre-maison.local
+127.0.0.1 ededoc.local
+127.0.0.1 poupelin.local
+127.0.0.1 numy.local
+127.0.0.1 pierreguerin.local
+127.0.0.1 polybaie.local
+127.0.0.1 mvue.local
+127.0.0.1 polypose.local
+127.0.0.1 bridge.local
+127.0.0.1 react-tuto.local
+127.0.0.1 ntfy.local
+127.0.0.1 isbn-api.local
+127.0.0.1 sonarqube.local
+127.0.0.1 golf-manville.local
+127.0.0.1 sitlor.local
+127.0.0.1 hennessy.local
+127.0.0.1 fake-calendar.local
+127.0.0.1 fake-data.local
+127.0.0.1 isiadoc.local
+127.0.0.1 portail-technicien.local
+127.0.0.1 portail-nvl.local
+127.0.0.1 portail-revendeur.local
+127.0.0.1 prometheus.local
+127.0.0.1 grafana.local
+127.0.0.1 cadvisor.local
+127.0.0.1 node-exporter.local
+127.0.0.1 oyat-command-manager.local
+10.16.100.162 clarity.local
+127.0.0.1 rehook.local
+127.0.0.1 callback.local
+127.0.0.1 mailservice.local kibana.numy-mailing.local relay.numy-mailing.local sendator.numy-mailing.local
+# FIN GROUPE local
+# GROUPE PhpMyAdmin
+127.0.0.1		phpmyadmin.local
+109.239.118.76		phpmyadmin01.idline
+109.239.118.77		phpmyadmin02.idline
+109.239.118.78		phpmyadmin03.idline
+109.239.118.86		phpmyadmin04.idline
+109.239.118.107		phpmyadmin05.idline
+109.239.119.58		phpmyadmin06.idline
+109.239.119.82		phpmyadmin07.idline
+109.239.119.37		phpmyadmin08.idline
+109.239.119.54		phpmyadmin-portail-relance.idline
+109.239.119.23		phpmyadmin-portail-relance-v3.idline
+109.239.119.192		phpmyadmin-ededoc-v3-preprod-on-demand.idline
+109.239.117.71		phpmyadmin-nvl.idline
+109.239.119.150		phpmyadmin-nvl-new.idline
+109.239.119.53		phpmyadmin-mvue35.idline
+109.239.119.53		coroot-mvue35.idline
+109.239.119.53		glitchtip-mvue35.idline
+109.239.119.80		phpmyadmin-mvue35-preprod.idline
+109.239.119.71		phpmyadmin-mvue35-dev.idline
+109.239.119.59		phpmyadmin-mvue.idline
+192.168.214.1		phpmyadmin-ecommerce-novenci.idline
+109.239.119.193		phpmyadmin-ededoc-v3-on-demand.idline
+109.239.119.150 phpmyadmin-nvl-new.idline
+# FIN GROUPE PhpMyAdmin
+# GROUPE Ededoc
+#127.0.0.1 portail-conges.local
+#127.0.0.1 conges.local
+#127.0.0.1 my-conges.local
+#127.0.0.1 e-relance.local
+#127.0.0.1 ged-admin.local
+#127.0.0.1 portail-ged.local
+#127.0.0.1 portail-ged-v2.local
+#127.0.0.1 my-ededoc.local
+#127.0.0.1 on-demand.local
+#127.0.0.1 portail-rh.local
+#127.0.0.1 portail-rh-admin.local
+#127.0.0.1 sso-ededoc.local
+#127.0.0.1 facturex.local
+# 109.239.119.54 dev-on-demand.ededoc.fr
+# 109.239.119.54 dev-portailged-v2.ededoc.fr
+# FIN GROUPE Ededoc
+# GROUPE Perso
+127.0.0.1 robin-parisot.local
+127.0.0.1 cours-stephan.local
+127.0.0.1 philosophie-du-patrimoine.local
+127.0.0.1 initiative-omega.local
+127.0.0.1 init-omega.local
+127.0.0.1 stage-eva.local
+127.0.0.1 site-sekhmetbast.local
+127.0.0.1 project-a3.local
+127.0.0.1 project-a3.robin-parisot.fr
+127.0.0.1 piscine-kalculator.local
+127.0.0.1 social-publishator.local
+127.0.0.1 sc-hauling-roadmap.local
+127.0.0.1 naas.local
+127.0.0.1 pulsar42.local
+127.0.0.1 erepublik.local
+127.0.0.1 star-frame.local
+127.0.0.1 star-citizen-database.local
+127.0.0.1 star-citizen-mcp.local
+127.0.0.1 naas-games.local
+127.0.0.1 banana-game.local
+127.0.0.1 shadoc-tv.local
+127.0.0.1 symfony-showcase.local
+127.0.0.1 pma.symfony-showcase.local
+127.0.0.1 test-mcp.local
+127.0.0.1 test.local
+127.0.0.1 forum.local
+127.0.0.1 oovya.local
+127.0.0.1 wikiarchives.local
+127.0.0.1 shadoctv.store.local
+127.0.0.1 poc-giveaway.local
+127.0.0.1 wikiarchives.local
+127.0.0.1 mail.wikiarchives.local
+127.0.0.1 pma.wikiarchives.local
+127.0.0.1 redis.wikiarchives.local
+127.0.0.1 wikiarchives-piwigo.local
+188.114.97.3 traefik.wikiarchives.space
+80.11.153.47 robin.wikiarchives.space
+127.0.0.1 shadoctv.local pma.shadoctv.local mercure.shadoctv.local
+127.0.0.1 trad-naas.local
+127.0.0.1 sc-hauling-manager.local
+# FIN GROUPE Perso
+# GROUPE oyat
+10.250.36.10 command-manager.oyat.fr
+# FIN GROUPE oyat
+# GROUPE nvl
+#109.239.118.107 url-checker.idline
+#109.239.118.107 mailer-formation.idline
+#109.239.118.107 crm-ozanges.idline
+#109.239.119.82 preprod.comptoirdesplantes.com
+#109.239.119.37 project-manager.idline
+#109.239.119.37 matomo.idline
+#109.239.119.37 cds.idline
+#109.239.119.37 php-80.local
+#109.239.119.237 portail-technicien.org
+#109.239.119.237 wud.nvl.fr
+#109.239.119.237 beszel.nvl.fr
+#109.239.119.237 prometheus.nvl.fr
+#109.239.119.237 grafana.nvl.fr
+#109.239.119.237 dozzle.nvl.fr
+#109.239.119.237 nodered.nvl.fr
+# FIN GROUPE nvl
+# GROUPE ededoc
+#109.239.119.23 preprod-on-demand.ededoc.fr
+#109.239.119.23 preprod-esign.ededoc.fr
+#109.239.119.192	preprod-on-demand.ededoc.fr
+#10.250.23.1 dev-login.ededoc.fr
+#10.250.23.1 dev-api.ededoc.fr
+#10.250.23.1 dev-portail.ededoc.fr
+#10.250.23.1 dev-webviewer.ededoc.fr
+#10.250.23.1 dev4-identity.ededoc.fr
+#10.250.23.1 dev4-achats.ededoc.fr
+#10.250.23.1 dev4-api.ededoc.fr
+#10.250.24.1 traefik-v4.ededoc.fr
+#10.250.24.1 portainer-v4.ededoc.fr
+#10.250.24.1 phpmyadmin-v4.ededoc.fr
+#10.250.24.1 wud-v4.ededoc.fr
+#10.250.23.2 traefik-v4-dev.ededoc.fr
+#10.250.23.2 portainer-v4-dev.ededoc.fr
+#10.250.23.2 phpmyadmin-v4-dev.ededoc.fr
+#10.250.23.2 wud-v4-dev.ededoc.fr
+# FIN GROUPE ededoc
+# GROUPE mvue
+109.239.119.80 phpmyadmin.mvuepreprod.fr
+109.239.119.80 mvuepreprod.fr
+109.239.119.80 portainer.mvue-preprod.fr
+109.239.119.80 traefik.mvue-preprod.fr
+# FIN GROUPE mvue
+127.0.0.1 mvue-supervision.local
+109.239.119.53 dockhand-mvue35.idline
+192.168.214.17 documentator.idline.fr
+127.0.0.1 cmdb.local
+127.0.0.1 nvl-studio.local
+127.0.0.1 gitlab-nvl.local sonar-nvl.local
+192.168.214.17 nvl-studio.nvl.fr
